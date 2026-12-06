@@ -20,11 +20,14 @@ I care about code that is simple, clear, and easy to maintain.
 | --- | --- |
 | [9router-xcvbn13](https://github.com/xcvbn13/9router-xcvbn13) | A fork of 9router — an AI coding proxy that connects Claude Code, Codex, Cursor, and Cline to many providers. Upstream updates painfully slowly, so I forked it and maintain my own version with faster fixes. |
 | [arch-porto](https://github.com/xcvbn13/arch-porto) | A portfolio website built as an Arch Linux-style shell. The idea: as a backend developer, I'm a bit lazy and stiff when it comes to crafting a polished frontend — so the site is a shell instead. |
+| [assistant](https://github.com/xcvbn13/assistant) | A self-hosted Telegram personal assistant running 24/7 on a Raspberry Pi — voice messages, project scanning and cost tracking, git repo polling, and scheduled stock analysis, powered by an LLM through opencode. |
 | [human-fall-detection](https://github.com/xcvbn13/human-fall-detection) | A lightweight Machine Learning fall-detection system that runs directly on a local edge device — no cloud, fast response, privacy intact. |
 | [cv-reader-and-sort-rank-candidate](https://github.com/xcvbn13/cv-reader-and-sort-rank-candidate) | Reads candidate CVs and automatically sorts and ranks applicants. |
 | [docker-database-global](https://github.com/xcvbn13/docker-database-global) | One database container shared across many projects, so I don't have to spin up the same DB version in every project. Local development only. |
 | [docker-nginx-global](https://github.com/xcvbn13/docker-nginx-global) | Reverse proxy so every Docker app runs behind one domain (e.g. `name.test`) without typing ports in the URL. Local development only. |
 | [docker-minio-global](https://github.com/xcvbn13/docker-minio-global) | One MinIO (object storage) container shared across many projects. Local development only. |
+| [printer-online-raspberry](https://github.com/xcvbn13/printer-online-raspberry) | Turns a Raspberry Pi into a driverless office print server (CUPS + AirPrint/IPP) that auto-attaches new USB printers and serves every office subnet through a static IP. Local network only. |
+| [auto-mount-ntfs](https://github.com/xcvbn13/auto-mount-ntfs) | Automatically mounts NTFS drives on Linux through a udev rule and systemd units — at boot and on hot-plug, no manual mount. |
 | [ak870-linux](https://github.com/xcvbn13/ak870-linux) | Linux driver for the Ajazz AK870 keyboard, published on the Arch AUR. |
 | [aj199-max-carbon-fiber-linux](https://github.com/xcvbn13/aj199-max-carbon-fiber-linux) | Linux driver for the Ajazz AJ199 Max Carbon Fiber mouse, published on the Arch AUR. |
 
