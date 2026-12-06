@@ -9,7 +9,7 @@ I care about code that is simple, clear, and easy to maintain.
 
 ## What I do
 
-- Web apps & APIs — Laravel, Node, Python
+- Web apps & APIs — Laravel, Express, Next.js, Python, kinda GO
 - Automation & CLI tooling
 - Docker and self-hosted services
 - Linux device drivers (AUR) & edge Machine Learning experiments
