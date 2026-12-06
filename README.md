@@ -2,7 +2,7 @@
 
 **Fullstack Web Developer**
 
-Membangun aplikasi web, tooling otomasi, dan eksperimen kecil di Linux.
+Membangun aplikasi web, tooling otomasi, driver perangkat Linux, dan eksperimen kecil di Linux.
 Fokus pada kode yang sederhana, jelas, dan gampang dirawat.
 
 ---
@@ -12,18 +12,20 @@ Fokus pada kode yang sederhana, jelas, dan gampang dirawat.
 - Aplikasi web & API — Laravel, Node, Python
 - Otomasi & tooling CLI
 - Docker dan self-hosted service
-- Sedikit eksperimen computer vision & perangkat Linux
+- Driver perangkat Linux (AUR) & eksperimen edge Machine Learning
 
 ## Proyek pilihan
 
 | Proyek | Tentang |
 | --- | --- |
-| [9router-xcvbn13](https://github.com/xcvbn13/9router-xcvbn13) | Proxy AI coding: sambungkan Claude Code, Codex, Cursor, Cline ke banyak provider dengan auto-fallback. |
-| [Laravel-Trik-Indonesia](https://github.com/xcvbn13/Laravel-Trik-Indonesia) | Kumpulan trik Laravel berbahasa Indonesia. |
-| [human-fall-detection](https://github.com/xcvbn13/human-fall-detection) | Eksperimen deteksi jatuh berbasis computer vision. |
-| [cv-reader](https://github.com/xcvbn13/cv-reader) | Tool Python untuk membaca dan memproses CV. |
-| [docker-nginx-global](https://github.com/xcvbn13/docker-nginx-global) | Setup Docker untuk Nginx. |
-| [ak870-linux](https://github.com/xcvbn13/ak870-linux) | Konfigurasi Linux untuk keyboard Ajazz AK870. |
+| [9router-xcvbn13](https://github.com/xcvbn13/9router-xcvbn13) | Fork dari 9router — proxy AI coding yang menghubungkan Claude Code, Codex, Cursor, dan Cline ke banyak provider. Upstream-nya lambat sekali update, jadi saya fork dan rawat versi sendiri dengan perbaikan yang lebih cepat. |
+| [human-fall-detection](https://github.com/xcvbn13/human-fall-detection) | Sistem deteksi jatuh ringan berbasis Machine Learning yang berjalan langsung di edge device lokal — tanpa cloud, respons cepat, privasi terjaga. |
+| [cv-reader-and-sort-rank-candidate](https://github.com/xcvbn13/cv-reader-and-sort-rank-candidate) | Membaca CV pelamar dan mengurutkan (meranking) kandidat secara otomatis. |
+| [docker-database-global](https://github.com/xcvbn13/docker-database-global) | Satu container database dipakai bersama banyak project, biar tak perlu bikin DB versi sama di tiap project. Khusus development lokal. |
+| [docker-nginx-global](https://github.com/xcvbn13/docker-nginx-global) | Reverse proxy agar semua app Docker jalan lewat satu domain (mis. `nama.test`) tanpa mengetik port di URL. Khusus development lokal. |
+| [docker-minio-global](https://github.com/xcvbn13/docker-minio-global) | Satu container MinIO (object storage) dipakai bersama banyak project. Khusus development lokal. |
+| [ak870-linux](https://github.com/xcvbn13/ak870-linux) | Driver keyboard Ajazz AK870 untuk Linux, dipublikasikan di AUR Arch. |
+| [aj199-max-carbon-fiber-linux](https://github.com/xcvbn13/aj199-max-carbon-fiber-linux) | Driver mouse Ajazz AJ199 Max Carbon Fiber untuk Linux, dipublikasikan di AUR Arch. |
 
 ## Stack
 
@@ -38,10 +40,7 @@ Fokus pada kode yang sederhana, jelas, dan gampang dirawat.
 
 ## Statistik
 
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=xcvbn13&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xcvbn13&layout=compact&hide_border=true&theme=github_dark&langs_count=6" alt="Top languages" />
-</p>
+<img src="./assets/stats.svg" width="820" alt="GitHub statistics" />
 
 ---
 
