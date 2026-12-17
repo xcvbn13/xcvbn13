@@ -31,6 +31,7 @@ I care about code that is simple, clear, and easy to maintain.
 | [auto-mount-ntfs](https://github.com/xcvbn13/auto-mount-ntfs) | Automatically mounts NTFS drives on Linux through a udev rule and systemd units — at boot and on hot-plug, no manual mount. |
 | [ak870-linux](https://github.com/xcvbn13/ak870-linux) | Linux driver for the Ajazz AK870 keyboard, published on the Arch AUR. |
 | [aj199-max-carbon-fiber-linux](https://github.com/xcvbn13/aj199-max-carbon-fiber-linux) | Linux driver for the Ajazz AJ199 Max Carbon Fiber mouse, published on the Arch AUR. |
+| [fantech-kanata-wg9-driver](https://github.com/xcvbn13/fantech-kanata-wg9-driver) | Linux (CachyOS/Arch) config driver for the Fantech Kanata Wireless WG9 mouse, built by reverse-engineering the Windows HID protocol — DPI stages, X/Y sensitivity, turbo, polling rate, LED zones, and battery readout. |
 
 ## Packages
 
