@@ -29,7 +29,7 @@ I care about code that is simple, clear, and easy to maintain.
 | [docker-minio-global](https://github.com/xcvbn13/docker-minio-global) | One MinIO (object storage) container shared across many projects. Local development only. |
 | [printer-online-raspberry](https://github.com/xcvbn13/printer-online-raspberry) | Turns a Raspberry Pi into a driverless office print server (CUPS + AirPrint/IPP) that auto-attaches new USB printers and serves every office subnet through a static IP. Local network only. |
 | [auto-mount-ntfs](https://github.com/xcvbn13/auto-mount-ntfs) | Automatically mounts NTFS drives on Linux through a udev rule and systemd units — at boot and on hot-plug, no manual mount. |
-| [ak870-linux](https://github.com/xcvbn13/ak870-linux) | Linux driver for the Ajazz AK870 keyboard, published on the Arch AUR. |
+| [ak870-linux](https://github.com/xcvbn13/ak870-linux) | Native Linux control for the AJAZZ AK870 / AKM870 MAX RGB keyboard and its LCD — reverse-engineered HID protocol in stdlib Python. Per-key lighting, remapping, macros, screen/GIF upload, and a GTK 4 app. Packaged for Arch (AUR), Fedora (COPR), and Debian/Ubuntu. |
 | [aj199-max-carbon-fiber-linux](https://github.com/xcvbn13/aj199-max-carbon-fiber-linux) | Linux driver for the Ajazz AJ199 Max Carbon Fiber mouse, published on the Arch AUR. |
 | [fantech-kanata-wg9-driver](https://github.com/xcvbn13/fantech-kanata-wg9-driver) | Linux (CachyOS/Arch) config driver for the Fantech Kanata Wireless WG9 mouse, built by reverse-engineering the Windows HID protocol — DPI stages, X/Y sensitivity, turbo, polling rate, LED zones, and battery readout. |
 
